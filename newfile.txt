@@ -1,2 +1,3 @@
 Hello Git
 This is my second change
+change made on my-new-branch
